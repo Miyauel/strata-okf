@@ -1,0 +1,7 @@
+{
+ "id": "IF-CON-001",
+ "kind": "interface",
+ "status": "있음",
+ "updated": "2026-12-08 13:04:18",
+ "json": "{\"id\": \"IF-CON-001\", \"system\": \"SYS-CON\", \"name\": \"고객의 계약 목록 조회\", \"method\": \"GET\", \"path\": \"/contracts?customer_id=\", \"access\": \"영업 지원 권한\", \"fields\": [{\"name\": \"contract_id\", \"ko\": \"계약 번호\", \"type\": \"id\", \"aliases\": [\"계약\"]}, {\"name\": \"customer_id\", \"ko\": \"고객 번호\", \"type\": \"id\"}, {\"name\": \"product_code\", \"ko\": \"상품 코드\", \"type\": \"code\", \"values\": [\"P-101\", \"P-205\", \"P-310\", \"P-412\"]}, {\"name\": \"start_date\", \"ko\": \"계약일\", \"type\": \"date\", \"aliases\": [\"가입일\", \"계약 시작일\", \"계약 기념일\"]}, {\"name\": \"status\", \"ko\": \"계약 상태\", \"type\": \"code\", \"values\": [\"유지\", \"실효\", \"해지\", \"만기\"], \"aliases\": [\"유지 여부\"]}, {\"name\": \"monthly_premium\", \"ko\": \"월 보험료\", \"type\": \"amount\", \"aliases\": [\"보험료\", \"납입액\"]}, {\"name\": \"maturity_date\", \"ko\": \"만기일\", \"type\": \"date\", \"aliases\": [\"만기\"]}], \"origin\": \"카탈로그\"}"
+}
