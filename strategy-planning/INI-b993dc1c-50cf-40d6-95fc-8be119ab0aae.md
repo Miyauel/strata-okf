@@ -4,7 +4,7 @@ id: "INI-b993dc1c-50cf-40d6-95fc-8be119ab0aae"
 title: "데이터 수집·검증"
 status: "제안"
 kind: "신규 구축"
-area: "신계약 (가입설계)"
+area: "N-7a264f86-4179-456b-a6cf-51ab1ef35997"
 raised_from:
 - "SRC-8a279475-eada-43c6-812a-2dd2b4ff81eb#37"
 - "SRC-d0d2fdbb-6b1f-4477-b0cd-ab988586f23d#29"
