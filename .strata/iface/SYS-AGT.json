@@ -1,0 +1,7 @@
+{
+ "id": "SYS-AGT",
+ "kind": "system",
+ "status": "있음",
+ "updated": "2026-12-08 13:04:18",
+ "json": "{\"id\": \"SYS-AGT\", \"name\": \"영업 조직 시스템\", \"desc\": \"설계사와 지점\", \"owner\": \"IT 담당 (가상)\", \"origin\": \"카탈로그\"}"
+}
