@@ -1,0 +1,7 @@
+{
+ "id": "IF-AGT-002",
+ "kind": "interface",
+ "status": "있음",
+ "updated": "2026-12-08 13:04:18",
+ "json": "{\"id\": \"IF-AGT-002\", \"system\": \"SYS-AGT\", \"name\": \"지점 목록 조회\", \"method\": \"GET\", \"path\": \"/branches\", \"access\": \"누구나 (사내)\", \"fields\": [{\"name\": \"branch_id\", \"ko\": \"지점 번호\", \"type\": \"id\"}, {\"name\": \"branch_name\", \"ko\": \"지점 이름\", \"type\": \"code\", \"values\": [\"가람지점\", \"누리지점\", \"다솜지점\"]}, {\"name\": \"region\", \"ko\": \"지점 지역\", \"type\": \"code\", \"values\": [\"서울\", \"경기\", \"부산\"]}], \"origin\": \"카탈로그\"}"
+}
