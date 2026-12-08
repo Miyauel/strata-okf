@@ -1,0 +1,7 @@
+{
+ "id": "IF-AGT-001",
+ "kind": "interface",
+ "status": "있음",
+ "updated": "2026-12-08 13:04:18",
+ "json": "{\"id\": \"IF-AGT-001\", \"system\": \"SYS-AGT\", \"name\": \"설계사 정보 조회\", \"method\": \"GET\", \"path\": \"/agents/{agent_id}\", \"access\": \"영업 지원 권한\", \"fields\": [{\"name\": \"agent_id\", \"ko\": \"설계사 번호\", \"type\": \"id\", \"aliases\": [\"설계사\"]}, {\"name\": \"agent_name\", \"ko\": \"설계사 이름\", \"type\": \"name\", \"pii\": \"개인정보\"}, {\"name\": \"branch_id\", \"ko\": \"소속 지점\", \"type\": \"code\", \"values\": [\"B-01\", \"B-02\", \"B-03\"], \"aliases\": [\"지점\"]}, {\"name\": \"grade\", \"ko\": \"설계사 등급\", \"type\": \"code\", \"values\": [\"일반\", \"우수\", \"명예\"]}], \"origin\": \"카탈로그\"}"
+}
