@@ -1,0 +1,7 @@
+{
+ "id": "IF-ACT-002",
+ "kind": "interface",
+ "status": "있음",
+ "updated": "2026-12-08 13:04:18",
+ "json": "{\"id\": \"IF-ACT-002\", \"system\": \"SYS-ACT\", \"name\": \"접촉 결과 등록\", \"method\": \"POST\", \"path\": \"/activities\", \"access\": \"영업 지원 권한 (쓰기)\", \"fields\": [{\"name\": \"customer_id\", \"ko\": \"고객 번호\", \"type\": \"id\"}, {\"name\": \"agent_id\", \"ko\": \"설계사 번호\", \"type\": \"id\"}, {\"name\": \"contact_date\", \"ko\": \"접촉일\", \"type\": \"date\"}, {\"name\": \"channel\", \"ko\": \"접촉 방법\", \"type\": \"code\", \"values\": [\"전화\", \"문자\", \"방문\", \"메신저\"]}, {\"name\": \"result\", \"ko\": \"접촉 결과\", \"type\": \"code\", \"values\": [\"통화함\", \"부재\", \"거절\", \"다음에\"], \"aliases\": [\"결과\"]}], \"origin\": \"카탈로그\"}"
+}
