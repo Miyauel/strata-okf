@@ -1,0 +1,7 @@
+{
+ "id": "SYS-MSG",
+ "kind": "system",
+ "status": "있음",
+ "updated": "2026-12-08 13:04:18",
+ "json": "{\"id\": \"SYS-MSG\", \"name\": \"알림 발송 시스템\", \"desc\": \"문자·알림톡 발송\", \"owner\": \"IT 담당 (가상)\", \"origin\": \"카탈로그\"}"
+}
