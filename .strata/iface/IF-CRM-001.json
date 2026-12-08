@@ -1,0 +1,7 @@
+{
+ "id": "IF-CRM-001",
+ "kind": "interface",
+ "status": "있음",
+ "updated": "2026-12-08 13:04:18",
+ "json": "{\"id\": \"IF-CRM-001\", \"system\": \"SYS-CRM\", \"name\": \"고객 기본 정보 조회\", \"method\": \"GET\", \"path\": \"/crm/customers/{customer_id}\", \"access\": \"영업 지원 권한, 개인정보 취급 승인 필요\", \"fields\": [{\"name\": \"customer_id\", \"ko\": \"고객 번호\", \"type\": \"id\", \"aliases\": [\"고객 ID\", \"고객\"]}, {\"name\": \"customer_name\", \"ko\": \"고객 이름\", \"type\": \"name\", \"pii\": \"개인정보\", \"aliases\": [\"고객명\", \"이름\"]}, {\"name\": \"birth_date\", \"ko\": \"생년월일\", \"type\": \"date\", \"pii\": \"개인정보\", \"aliases\": [\"생일\", \"출생일\", \"나이\"]}, {\"name\": \"gender\", \"ko\": \"성별\", \"type\": \"code\", \"values\": [\"남\", \"여\"]}, {\"name\": \"mobile\", \"ko\": \"휴대전화\", \"type\": \"phone\", \"pii\": \"개인정보\", \"aliases\": [\"연락처\", \"전화번호\", \"휴대폰\"]}, {\"name\": \"region\", \"ko\": \"거주 지역\", \"type\": \"code\", \"values\": [\"서울\", \"경기\", \"인천\", \"부산\", \"대구\", \"광주\", \"대전\"], \"aliases\": [\"지역\", \"주소\"]}, {\"name\": \"agent_id\", \"ko\": \"담당 설계사 번호\", \"type\": \"id\", \"aliases\": [\"담당 설계사\", \"담당자\"]}], \"origin\": \"카탈로그\"}"
+}
