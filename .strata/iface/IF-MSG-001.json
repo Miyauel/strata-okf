@@ -1,0 +1,7 @@
+{
+ "id": "IF-MSG-001",
+ "kind": "interface",
+ "status": "있음",
+ "updated": "2026-12-08 13:04:18",
+ "json": "{\"id\": \"IF-MSG-001\", \"system\": \"SYS-MSG\", \"name\": \"알림 발송 요청\", \"method\": \"POST\", \"path\": \"/messages\", \"access\": \"발송 권한, 문구는 준법 검토 통과본만\", \"fields\": [{\"name\": \"customer_id\", \"ko\": \"받는 고객 번호\", \"type\": \"id\"}, {\"name\": \"channel\", \"ko\": \"발송 채널\", \"type\": \"code\", \"values\": [\"문자\", \"알림톡\"], \"aliases\": [\"알림\", \"문자 발송\", \"발송\", \"알림 발송\"]}, {\"name\": \"template_id\", \"ko\": \"문구 번호\", \"type\": \"code\", \"values\": [\"T-01\", \"T-02\", \"T-03\"], \"aliases\": [\"문구\", \"알림 문구\"]}, {\"name\": \"send_at\", \"ko\": \"발송 시각\", \"type\": \"date\", \"aliases\": [\"발송일\"]}], \"origin\": \"카탈로그\"}"
+}
