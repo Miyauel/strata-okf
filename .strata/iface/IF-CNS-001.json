@@ -1,0 +1,7 @@
+{
+ "id": "IF-CNS-001",
+ "kind": "interface",
+ "status": "있음",
+ "updated": "2026-12-08 13:04:18",
+ "json": "{\"id\": \"IF-CNS-001\", \"system\": \"SYS-CNS\", \"name\": \"마케팅 수신 동의 조회\", \"method\": \"GET\", \"path\": \"/consents/{customer_id}\", \"access\": \"영업 지원 권한\", \"fields\": [{\"name\": \"customer_id\", \"ko\": \"고객 번호\", \"type\": \"id\"}, {\"name\": \"marketing_agree\", \"ko\": \"마케팅 수신 동의\", \"type\": \"bool\", \"aliases\": [\"수신 동의\", \"광고 동의\", \"동의 여부\", \"마케팅 동의\"]}, {\"name\": \"channels\", \"ko\": \"동의 채널\", \"type\": \"code\", \"values\": [\"문자\", \"전화\", \"이메일\"], \"aliases\": [\"수신 채널\"]}, {\"name\": \"agreed_at\", \"ko\": \"동의일\", \"type\": \"date\"}, {\"name\": \"expires_at\", \"ko\": \"동의 만료일\", \"type\": \"date\", \"aliases\": [\"동의 만료\"]}], \"origin\": \"카탈로그\"}"
+}
