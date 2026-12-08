@@ -1,0 +1,7 @@
+{
+ "id": "IF-ACT-001",
+ "kind": "interface",
+ "status": "있음",
+ "updated": "2026-12-08 13:04:18",
+ "json": "{\"id\": \"IF-ACT-001\", \"system\": \"SYS-ACT\", \"name\": \"고객 접촉 이력 조회\", \"method\": \"GET\", \"path\": \"/activities?customer_id=&from=&to=\", \"access\": \"영업 지원 권한\", \"fields\": [{\"name\": \"activity_id\", \"ko\": \"접촉 번호\", \"type\": \"id\"}, {\"name\": \"customer_id\", \"ko\": \"고객 번호\", \"type\": \"id\"}, {\"name\": \"agent_id\", \"ko\": \"설계사 번호\", \"type\": \"id\"}, {\"name\": \"contact_date\", \"ko\": \"접촉일\", \"type\": \"date\", \"aliases\": [\"최근 접촉일\", \"연락일\", \"마지막 연락\", \"방문일\"]}, {\"name\": \"channel\", \"ko\": \"접촉 방법\", \"type\": \"code\", \"values\": [\"전화\", \"문자\", \"방문\", \"메신저\"], \"aliases\": [\"연락 방법\", \"채널\"]}, {\"name\": \"summary\", \"ko\": \"접촉 내용 요약\", \"type\": \"text\", \"aliases\": [\"상담 내용\", \"메모\"]}], \"origin\": \"카탈로그\"}"
+}
