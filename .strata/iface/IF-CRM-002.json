@@ -1,0 +1,7 @@
+{
+ "id": "IF-CRM-002",
+ "kind": "interface",
+ "status": "있음",
+ "updated": "2026-12-08 13:04:18",
+ "json": "{\"id\": \"IF-CRM-002\", \"system\": \"SYS-CRM\", \"name\": \"고객 목록 조회 (조건)\", \"method\": \"GET\", \"path\": \"/crm/customers?agent_id=&birth_month=&region=\", \"access\": \"영업 지원 권한, 개인정보 취급 승인 필요, 한 번에 500건까지\", \"fields\": [{\"name\": \"customer_id\", \"ko\": \"고객 번호\", \"type\": \"id\"}, {\"name\": \"customer_name\", \"ko\": \"고객 이름\", \"type\": \"name\", \"pii\": \"개인정보\"}, {\"name\": \"birth_date\", \"ko\": \"생년월일\", \"type\": \"date\", \"pii\": \"개인정보\", \"aliases\": [\"생일\"]}, {\"name\": \"agent_id\", \"ko\": \"담당 설계사 번호\", \"type\": \"id\"}], \"origin\": \"카탈로그\"}"
+}
