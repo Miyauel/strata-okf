@@ -1,7 +1,7 @@
 # 통합 SoT
 
 요구 인터뷰 Agent 가 쓰는 통합 SoT(AI Native Operations)다. **이 폴더가 곧 Git 저장소 하나**이고 DB 는 없다. 규격 원문은 reference/ (okfkit/reference 의 사본).
-서버(Strata)만 이 저장소에 쓴다. 사람도 에이전트도 직접 고치지 않는다. 담당자의 이름은 넣지 않는다 (저장소 밖 data/people.json).
+서버(Strata)만 이 저장소에 쓴다. 사람도 에이전트도 직접 고치지 않는다. 사람의 이름은 넣지 않는다.
 여러 PC 가 같이 쓸 때는 PC 마다 이 저장소의 사본과 서버가 있고, 원격(origin) 하나를 사이에 두고 받아 와 합친다.
 
 ## 가지
