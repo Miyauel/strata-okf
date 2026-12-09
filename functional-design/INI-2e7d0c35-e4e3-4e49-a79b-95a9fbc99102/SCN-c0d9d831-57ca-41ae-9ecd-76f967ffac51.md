@@ -6,7 +6,7 @@ requirements:
 - "R-a42e16c4-ae3a-42f7-a166-9acc03f53aea@13"
 - "R-91a4b576-db3b-4f87-b264-0cc8355719b5@9"
 composition: "CMP-15d42d3c-8b81-4c4d-a07b-87e762fca542@3"
-status: "작성 중"
+status: "확정"
 version: 3
 ---
 
