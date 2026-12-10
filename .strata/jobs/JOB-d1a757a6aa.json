@@ -2,8 +2,8 @@
  "id": "JOB-d1a757a6aa",
  "key": "INI-4589d11a-9622-484e-b335-b1f23f07930b",
  "agent": "개발",
- "status": "실행 중",
- "json": "{\"reason\": \"담당자가 써 보고 고칠 것을 말함: dd?\", \"by\": \"진행 관리 에이전트\", \"sig\": \"\", \"input\": {}, \"output\": [], \"waits\": [], \"log\": [], \"error\": \"\", \"pc\": \"ad233fce\", \"started\": \"2026-12-10 14:52:33\"}",
+ "status": "끝",
+ "json": "{\"reason\": \"담당자가 써 보고 고칠 것을 말함: dd?\", \"by\": \"진행 관리 에이전트\", \"sig\": \"4a96f86180de\", \"input\": {}, \"output\": [\"development/INI-4589d11a-9622-484e-b335-b1f23f07930b/PLN-8a45c118-45bb-46ea-9902-64b29359a7a8.md\", \"development/INI-4589d11a-9622-484e-b335-b1f23f07930b/CODE-3344e042-2da4-44bb-aa9d-d5147d7573e5.md\", \"development/INI-4589d11a-9622-484e-b335-b1f23f07930b/BLD-7dbf28cd-11b0-4d4a-a9c6-227069838331.md\", \"development/INI-4589d11a-9622-484e-b335-b1f23f07930b/TR-79823d57-3c3f-468f-8447-c4b132eb73c7.md\"], \"waits\": [], \"log\": [\"14:52:33 고칠 것을 받음: dd?\", \"14:52:33 가상 인프라: 개발 서버 dev-app-01 의 작업 자리 · 개발 환경에서 부를 IF 2/2 · 코딩 에이전트에 넘길 조회 도구 25개 · 화면은 가상생명 공통 화면 꼴 (/_ui/gasang.css)\", \"14:52:33 MCP 확인 기록 SRC-9b5001: 5대목\", \"14:52:33 코딩 에이전트의 파트 MCP 조회 21번: CALL-000117 biz_if__get_interface, CALL-000118 biz_if__get_interface, CALL-000119 biz_if__get_interface, CALL-000120 infra__list_environments, CALL-000121 data_db__describe_table, CALL-000122 infra__check_access, CALL-000123 infra__check_access, CALL-000124 infra__get_server\", \"14:52:33 개발 에이전트 실패: TypeError: instructions() got an unexpected keyword argument 'made'\", \"14:52:33 개발 에이전트: 시험 0/20 합격 · 판정 불합격 · 실행 문제: TypeError: instructions() got an unexpected keyword argument 'made'\"], \"error\": \"\", \"pc\": \"ad233fce\", \"started\": \"2026-12-10 14:52:33\", \"ended\": \"2026-12-10 14:52:33\"}",
  "created": "2026-12-10 14:52:32",
  "updated": "2026-12-10 14:52:33",
  "n": 20
