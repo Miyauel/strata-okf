@@ -6,9 +6,11 @@ initiative: "INI-bb420b57-5532-44d7-89a5-8115688ea0dd"
 status: "제안"
 kind: "규범"
 change_type: "신설"
-target: []
+target:
+- "N-a5763e2a-77e1-4802-a286-bce78d1f6661@1"
 sources:
 - "SRC-fac11e0b-2fd7-454e-9315-327e8e06218c#1"
+- "SRC-fac11e0b-2fd7-454e-9315-327e8e06218c#2"
 - "SRC-8a279475-eada-43c6-812a-2dd2b4ff81eb#3"
 - "SRC-8a279475-eada-43c6-812a-2dd2b4ff81eb#30"
 - "SRC-d0d2fdbb-6b1f-4477-b0cd-ab988586f23d#79"
@@ -16,7 +18,7 @@ sources:
 
 ## 변경 내용
 
-대상 업무: 아직 정하지 않음
+대상 업무: 영업 > 영업활동 기록·후속관리 > 고객 접촉 결과와 다음 약속 기록 (N-a5763e2a-77e1-4802-a286-bce78d1f6661@1)
 
 이 업무에 에이전트의 역할을 새로 둔다. 정본에 생길 것: 규범적 역할 규범과 이 업무의 수행 담당 (배치될 때).
 
