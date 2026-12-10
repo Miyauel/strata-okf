@@ -4,7 +4,7 @@ id: "INI-ee949efa-0b18-48d0-b5d3-eaa99cc0d654"
 title: "설계 효율화 (보조)"
 status: "제안"
 kind: "신규 구축"
-area: "N-7a264f86-4179-456b-a6cf-51ab1ef35997"
+area: "N-e855c255-38ea-43b4-90c3-9cb9c4c7617c"
 raised_from:
 - "SRC-8a279475-eada-43c6-812a-2dd2b4ff81eb#41"
 - "SRC-d0d2fdbb-6b1f-4477-b0cd-ab988586f23d#33"
