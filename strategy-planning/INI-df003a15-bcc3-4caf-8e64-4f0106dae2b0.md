@@ -4,7 +4,7 @@ id: "INI-df003a15-bcc3-4caf-8e64-4f0106dae2b0"
 title: "설명·스크립트 생성"
 status: "제안"
 kind: "신규 구축"
-area: "N-7a264f86-4179-456b-a6cf-51ab1ef35997"
+area: "N-e855c255-38ea-43b4-90c3-9cb9c4c7617c"
 raised_from:
 - "SRC-8a279475-eada-43c6-812a-2dd2b4ff81eb#40"
 - "SRC-d0d2fdbb-6b1f-4477-b0cd-ab988586f23d#29"
