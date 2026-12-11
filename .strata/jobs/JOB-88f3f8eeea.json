@@ -2,8 +2,8 @@
  "id": "JOB-88f3f8eeea",
  "key": "INI-14c616c2-b80a-4400-88b9-9a0f3bd9c07e",
  "agent": "배치",
- "status": "실행 중",
- "json": "{\"reason\": \"개발 시험 합격 (커밋 fd01a6d8a6da): 검증 환경에 배포\", \"by\": \"진행 관리 에이전트\", \"sig\": \"\", \"input\": {}, \"output\": [], \"waits\": [], \"log\": [], \"error\": \"\", \"pc\": \"ad233fce\", \"started\": \"2026-12-11 14:24:01\"}",
+ "status": "실패",
+ "json": "{\"reason\": \"개발 시험 합격 (커밋 fd01a6d8a6da): 검증 환경에 배포\", \"by\": \"진행 관리 에이전트\", \"sig\": \"\", \"input\": {}, \"output\": [], \"waits\": [], \"log\": [\"14:24:01 배포할 자리 AI 업무 앱 (SYS-AIAPP) · 검증 stg-aiapp-01 · 운영 prd-aiapp-01, prd-aiapp-02 (인프라가 정함 · CALL-000302): 새로 만드는 화면 · 에이전트 · API · 배치는 업무 시스템의 WAS 에 얹지 않고 AI 업무 앱 자리에 올린다. 업무 시스템은 IF 로만 부르고, 업무 시스템의 판과 따로 올리고 내린다\", \"14:24:01 MCP 확인 기록 SRC-d3d25c: 2대목\", \"14:24:01 실패: AttributeError: 'str' object has no attribute 'get'\", \"14:24:01 Traceback (most recent call last):\\n  File \\\"D:\\\\workspace\\\\동양\\\\05_검토_인터뷰에이전트\\\\strata\\\\layer.py\\\", line 876, in run\\n    agents.run(j[\\\"agent\\\"], ctx)                         # AI 를 부르는 동안 잠금을 잡지 않는다\\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"D:\\\\workspace\\\\동양\\\\05_검토_인터뷰에이전트\\\\strata\\\\agents.py\\\", line 101, in run\\n    {\\\"기능적 설계\\\": functional_design, \\\"기술적 설계\\\": technical_design, \\\"개발\\\": development, \\\"배치\\\": release}[agent](ctx)\\n  File \\\"D:\\\\workspace\\\\동양\\\\05_검토_인터뷰에이전트\\\\strata\\\\agents.py\\\", line 854, in release\\n    return _release_real(ctx)\\n           ^^^^^^^^^^^^^^^^^^\\nAttributeError: 'str' object has no attribute 'get'\\n\"], \"error\": \"AttributeError: 'str' object has no attribute 'get'\", \"pc\": \"ad233fce\", \"started\": \"2026-12-11 14:24:01\", \"ended\": \"2026-12-11 14:24:01\"}",
  "created": "2026-12-11 14:24:01",
  "updated": "2026-12-11 14:24:01",
  "n": 34
