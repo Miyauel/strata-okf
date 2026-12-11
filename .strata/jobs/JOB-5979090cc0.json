@@ -2,9 +2,9 @@
  "id": "JOB-5979090cc0",
  "key": "INI-14c616c2-b80a-4400-88b9-9a0f3bd9c07e",
  "agent": "기술적 설계",
- "status": "실행 중",
- "json": "{\"reason\": \"이행 승인이 지남\", \"by\": \"진행 관리 에이전트\", \"sig\": \"\", \"input\": {}, \"output\": [], \"waits\": [], \"log\": [], \"error\": \"\", \"pc\": \"ad233fce\", \"started\": \"2026-12-11 13:18:45\"}",
+ "status": "끝",
+ "json": "{\"reason\": \"이행 승인이 지남\", \"by\": \"진행 관리 에이전트\", \"sig\": \"b49c03fb3bb8\", \"input\": {}, \"output\": [\"technical-design/INI-14c616c2-b80a-4400-88b9-9a0f3bd9c07e/ARC-40d76590-33fa-44bc-a3b1-2ac968d3cdcc.md\", \"technical-design/INI-14c616c2-b80a-4400-88b9-9a0f3bd9c07e/BSP-73b706ea-3f73-471a-b91f-cba06493caf9.md\", \"technical-design/INI-14c616c2-b80a-4400-88b9-9a0f3bd9c07e/DSP-03f935ad-a58f-4753-b720-320028350952.md\"], \"waits\": [], \"log\": [\"13:18:45 개발 환경 「IF-ACT-001」 → 파트 MCP 가능\", \"13:18:45 개발 환경 「IF-AGT-001」 → 파트 MCP 가능\", \"13:18:45 MCP 확인 기록 SRC-feb8a8: 8대목\", \"13:19:48 AI 초안 받음 (design_td@2)\", \"13:19:48 AI 초안: 구성 요소 11, 동작 15, IF 접근 3, 파트 MCP 로 개발 환경을 확인한 IF 2\"], \"error\": \"\", \"pc\": \"ad233fce\", \"started\": \"2026-12-11 13:18:45\", \"ended\": \"2026-12-11 13:19:48\"}",
  "created": "2026-12-11 13:18:45",
- "updated": "2026-12-11 13:18:45",
+ "updated": "2026-12-11 13:19:48",
  "n": 24
 }
