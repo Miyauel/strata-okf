@@ -2,8 +2,8 @@
  "id": "JOB-bf1880708d",
  "key": "INI-14c616c2-b80a-4400-88b9-9a0f3bd9c07e",
  "agent": "배치",
- "status": "실행 중",
- "json": "{\"reason\": \"개발 시험 합격 (커밋 fd01a6d8a6da): 검증 환경에 배포\", \"by\": \"진행 관리 에이전트\", \"sig\": \"\", \"input\": {}, \"output\": [], \"waits\": [], \"log\": [], \"error\": \"\", \"pc\": \"ad233fce\", \"started\": \"2026-12-11 14:27:56\"}",
+ "status": "실패",
+ "json": "{\"reason\": \"개발 시험 합격 (커밋 fd01a6d8a6da): 검증 환경에 배포\", \"by\": \"진행 관리 에이전트\", \"sig\": \"fd01a6d8a6da\", \"input\": {}, \"output\": [], \"waits\": [], \"log\": [\"14:27:56 배포할 자리 AI 업무 앱 (SYS-AIAPP) · 검증 stg-aiapp-01 · 운영 prd-aiapp-01, prd-aiapp-02 (인프라가 정함 · CALL-000330): 새로 만드는 화면 · 에이전트 · API · 배치는 업무 시스템의 WAS 에 얹지 않고 AI 업무 앱 자리에 올린다. 업무 시스템은 IF 로만 부르고, 업무 시스템의 판과 따로 올리고 내린다\", \"14:27:56 MCP 확인 기록 SRC-e4ce20: 2대목\", \"14:27:56 실패: AttributeError: 'str' object has no attribute 'get'\", \"14:27:56 Traceback (most recent call last):\\n  File \\\"D:\\\\workspace\\\\동양\\\\05_검토_인터뷰에이전트\\\\strata\\\\agents.py\\\", line 854, in release\\n    return _release_real(ctx)\\n           ^^^^^^^^^^^^^^^^^^\\n  File \\\"D:\\\\workspace\\\\동양\\\\05_검토_인터뷰에이전트\\\\strata\\\\agents.py\\\", line 910, in _release_real\\n    if e.get(\\\"status\\\") not in (\\\"승인 대기\\\", \\\"배포함\\\") and not _reflect(ctx, dep, env):   # 개발 때 더한 것을 그 환경에 먼저 (승인을 기다리면 멈춤)\\n                                                              ^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"D:\\\\workspace\\\\동양\\\\05_검토_인터뷰에이전트\\\\strata\\\\agents.py\\\", line 992, in _reflect\\n    _reflect_result(s, _now_done(a, link))\\n  File \\\"D:\\\\workspace\\\\동양\\\\05_검토_인터뷰에이전트\\\\strata\\\\agents.py\\\", line 1023, in _reflect_result\\n    made = f\\\"{i.get('path', '')} · 환경 {'·'.join(i.get('envs') or [])}\\\"\\n              ^^^^^\\nAttributeError: 'str' object has no attribute 'get'\\n\"], \"error\": \"AttributeError: 'str' object has no attribute 'get'\", \"pc\": \"ad233fce\", \"started\": \"2026-12-11 14:27:56\", \"ended\": \"2026-12-11 14:27:56\"}",
  "created": "2026-12-11 14:24:20",
  "updated": "2026-12-11 14:27:56",
  "n": 48
