@@ -3,7 +3,7 @@ type: "Requirement"
 id: "R-cefbb265-810a-43a8-ba44-c9820dbfafd5"
 title: "설계사·지점 역량 분석 — 판단 기준"
 initiative: "INI-4ae7b01d-8e45-4915-845d-2b843b60830b"
-status: "제안"
+status: "확인"
 kind: "규범"
 change_type: "신설"
 target:
