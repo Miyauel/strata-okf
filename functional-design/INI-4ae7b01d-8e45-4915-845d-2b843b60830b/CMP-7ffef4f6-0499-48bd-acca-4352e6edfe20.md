@@ -8,7 +8,7 @@ requirements:
 process:
 - "N-74fd9c41-1a51-483e-8d8c-5e7b3dfa4b73@8"
 derived_from: []
-status: "작성 중"
+status: "확정"
 version: 3
 ---
 
