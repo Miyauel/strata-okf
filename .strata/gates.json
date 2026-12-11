@@ -28,5 +28,20 @@
   "done": "",
   "id": "47a1d1bb34",
   "pc": "ad233fce"
+ },
+ {
+  "seq": 18,
+  "key": "INI-bb420b57-5532-44d7-89a5-8115688ea0dd",
+  "gate": "이행 승인",
+  "by": "담당자",
+  "at": "2026-12-11 16:36:23",
+  "event": 60,
+  "status": "대기",
+  "commit_id": "",
+  "files": 0,
+  "note": "",
+  "done": "",
+  "id": "f55eb6455f",
+  "pc": "ad233fce"
  }
 ]
