@@ -51,11 +51,11 @@
   "by": "담당자",
   "at": "2026-12-11 16:54:24",
   "event": 61,
-  "status": "대기",
-  "commit_id": "",
+  "status": "씀",
+  "commit_id": "f08d9b12ab4c",
   "files": 0,
-  "note": "",
-  "done": "",
+  "note": "INI-bb420b57-5532-44d7-89a5-8115688ea0dd · 현업 확인",
+  "done": "2026-12-11 16:57:43",
   "id": "297cb61634",
   "pc": "ad233fce"
  }
