@@ -66,11 +66,11 @@
   "by": "담당자",
   "at": "2026-12-11 16:58:37",
   "event": 65,
-  "status": "대기",
-  "commit_id": "",
-  "files": 0,
-  "note": "",
-  "done": "",
+  "status": "씀",
+  "commit_id": "2e684c1d36bd",
+  "files": 12,
+  "note": "INI-bb420b57-5532-44d7-89a5-8115688ea0dd · 현업 확인",
+  "done": "2026-12-11 17:12:23",
   "id": "13dff9e738",
   "pc": "ad233fce"
  }
