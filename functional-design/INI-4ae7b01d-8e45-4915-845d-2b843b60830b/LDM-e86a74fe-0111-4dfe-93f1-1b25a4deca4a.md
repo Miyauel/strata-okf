@@ -2,7 +2,7 @@
 type: "Logical Data Model"
 id: "LDM-e86a74fe-0111-4dfe-93f1-1b25a4deca4a"
 terms: []
-status: "작성 중"
+status: "확정"
 version: 3
 ---
 
