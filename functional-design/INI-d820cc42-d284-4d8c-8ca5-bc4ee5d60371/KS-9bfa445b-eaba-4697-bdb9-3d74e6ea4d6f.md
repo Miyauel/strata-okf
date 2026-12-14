@@ -3,7 +3,7 @@ type: "Knowledge Source"
 id: "KS-9bfa445b-eaba-4697-bdb9-3d74e6ea4d6f"
 kind: "문서"
 owner: "담당자"
-status: "작성 중"
+status: "확정"
 version: 3
 ---
 
