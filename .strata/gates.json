@@ -88,5 +88,20 @@
   "done": "",
   "id": "81b61fd0cc",
   "pc": "ad233fce"
+ },
+ {
+  "seq": 30,
+  "key": "INI-2e7d0c35-e4e3-4e49-a79b-95a9fbc99102",
+  "gate": "이행 승인",
+  "by": "담당자",
+  "at": "2026-12-14 16:30:32",
+  "event": 104,
+  "status": "대기",
+  "commit_id": "",
+  "files": 0,
+  "note": "",
+  "done": "",
+  "id": "4ee99b7302",
+  "pc": "ad233fce"
  }
 ]
