@@ -1,18 +1,19 @@
 ---
-type: "Initiative"
-id: "INI-df003a15-bcc3-4caf-8e64-4f0106dae2b0"
-title: "설명·스크립트 생성"
-status: "제안"
-kind: "신규 구축"
-area: "N-e855c255-38ea-43b4-90c3-9cb9c4c7617c"
+type: Initiative
+id: INI-df003a15-bcc3-4caf-8e64-4f0106dae2b0
+title: 설명·스크립트 생성
+status: 기각
+kind: 신규 구축
+area: N-e855c255-38ea-43b4-90c3-9cb9c4c7617c
 raised_from:
-- "SRC-8a279475-eada-43c6-812a-2dd2b4ff81eb#40"
-- "SRC-d0d2fdbb-6b1f-4477-b0cd-ab988586f23d#29"
-- "SRC-d0d2fdbb-6b1f-4477-b0cd-ab988586f23d#46"
-- "SRC-ad2c98fe-81b8-4f07-9202-38a83879099c#AGT-NEW-005"
-- "SRC-ad2c98fe-81b8-4f07-9202-38a83879099c#AGT-NEW-013"
-- "SRC-f5ca8889-b04b-412a-9d4b-388fbed3cacb#explain"
-- "SRC-8a279475-eada-43c6-812a-2dd2b4ff81eb#3"
+- SRC-8a279475-eada-43c6-812a-2dd2b4ff81eb#40
+- SRC-d0d2fdbb-6b1f-4477-b0cd-ab988586f23d#29
+- SRC-d0d2fdbb-6b1f-4477-b0cd-ab988586f23d#46
+- SRC-ad2c98fe-81b8-4f07-9202-38a83879099c#AGT-NEW-005
+- SRC-ad2c98fe-81b8-4f07-9202-38a83879099c#AGT-NEW-013
+- SRC-f5ca8889-b04b-412a-9d4b-388fbed3cacb#explain
+- SRC-8a279475-eada-43c6-812a-2dd2b4ff81eb#3
+rejected_reason: 'RFP 업무 목록에서 미리 만든 과제 후보로, 배포되지 않아 거둔다 (담당자: 배포된 것만 남긴다)'
 ---
 
 ## 배경과 목표
