@@ -13,5 +13,20 @@
   "done": "",
   "id": "8744ec23cf",
   "pc": "ad233fce"
+ },
+ {
+  "seq": 22,
+  "key": "INI-d820cc42-d284-4d8c-8ca5-bc4ee5d60371",
+  "gate": "현업 확인",
+  "by": "담당자",
+  "at": "2026-12-14 10:06:43",
+  "event": 68,
+  "status": "대기",
+  "commit_id": "",
+  "files": 0,
+  "note": "",
+  "done": "",
+  "id": "25f79a5c9c",
+  "pc": "ad233fce"
  }
 ]
