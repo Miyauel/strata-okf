@@ -43,5 +43,20 @@
   "done": "2026-12-09 17:33:28",
   "id": "d6ba5a9b6e",
   "pc": "ad233fce"
+ },
+ {
+  "seq": 24,
+  "key": "INI-2e7d0c35-e4e3-4e49-a79b-95a9fbc99102",
+  "gate": "과제 승인",
+  "by": "담당자",
+  "at": "2026-12-14 16:29:36",
+  "event": 91,
+  "status": "대기",
+  "commit_id": "",
+  "files": 0,
+  "note": "",
+  "done": "",
+  "id": "d66bee61d6",
+  "pc": "ad233fce"
  }
 ]
