@@ -8,7 +8,7 @@ standard:
 confirmed: ""
 file: "MK-34ef1e8a (「화면」의 html)"
 adopted_reason: "계획 카드의 화면 초안 (계획 승인으로 화면 명세가 됨)"
-status: "작성 중"
+status: "확정"
 version: 3
 ---
 
