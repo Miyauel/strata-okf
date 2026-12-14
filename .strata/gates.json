@@ -111,11 +111,11 @@
   "by": "담당자",
   "at": "2026-12-14 16:29:37",
   "event": 95,
-  "status": "대기",
-  "commit_id": "",
+  "status": "씀",
+  "commit_id": "5ba4f798d13a",
   "files": 0,
-  "note": "",
-  "done": "",
+  "note": "INI-bb420b57-5532-44d7-89a5-8115688ea0dd · 이행 승인",
+  "done": "2026-12-14 16:33:25",
   "id": "b98d74f58f",
   "pc": "ad233fce"
  }
